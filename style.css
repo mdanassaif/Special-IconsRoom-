@@ -438,3 +438,6 @@ html:not(.vt) body,html:not(.vt) .tile,html:not(.vt) .side,html:not(.vt) .dock{t
 @keyframes gh-bump{40%{transform:translateY(-3px) scale(1.2)}}
 .gh:hover .gh-n[title=Stars] svg{animation:gh-spin .6s var(--spring)}
 @keyframes gh-spin{50%{transform:rotate(72deg) scale(1.25)}}
+/* install chip */
+#pjsx{white-space:nowrap}
+#pjsx .pm{opacity:.5}

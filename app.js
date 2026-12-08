@@ -175,7 +175,7 @@
     $('#pv').innerHTML = svg(p, { size: 30 });
     $('#pname').textContent = p.n;
     $('#ptags').textContent = p.cat;
-    $('#pjsx').textContent = `<${pascal(p.n)}Icon />`;
+    $('#pjsx').innerHTML = `<span class="pm">npx shadcn add</span> ${location.host === 'motion.iconsroom.com' ? '' : 'motion.iconsroom.com'}/r/${p.n}`;
     $('#vcode').setAttribute('aria-pressed', st.code);
     $('#codewrap').hidden = !st.code;
     if (st.code) {
@@ -187,7 +187,7 @@
       $('#code').innerHTML = hl(src).split('\n').map((l) => `<span class="ln">${l || ' '}</span>`).join('\n');
     }
   }
-  $('#ccmd').addEventListener('click', () => copy($('#pjsx').textContent, 'Copied ' + $('#pjsx').textContent));
+  $('#ccmd').addEventListener('click', () => copy(`npx shadcn@latest add https://motion.iconsroom.com/r/${st.pick.n}.json`, `Copied install for ${pascal(st.pick.n)}Icon`));
   function pick(i, previewPlay = true) {
     st.pick = i; paintDock();
     $$('.tile', grid).forEach((t) => t.setAttribute('aria-pressed', t.dataset.n === (i && i.n)));

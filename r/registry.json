@@ -1,0 +1,3007 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "iconsroom",
+  "homepage": "https://motion.iconsroom.com",
+  "items": [
+    {
+      "name": "bell",
+      "type": "registry:ui",
+      "title": "BellIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bell-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bell-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "heart",
+      "type": "registry:ui",
+      "title": "HeartIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/heart-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/heart-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "send",
+      "type": "registry:ui",
+      "title": "SendIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/send-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/send-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "ToggleIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/toggle-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/toggle-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "droplet",
+      "type": "registry:ui",
+      "title": "DropletIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/droplet-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/droplet-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "check",
+      "type": "registry:ui",
+      "title": "CheckIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/check-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/check-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "star",
+      "type": "registry:ui",
+      "title": "StarIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/star-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/star-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "trash",
+      "type": "registry:ui",
+      "title": "TrashIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/trash-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/trash-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "lock",
+      "type": "registry:ui",
+      "title": "LockIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/lock-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/lock-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mail",
+      "type": "registry:ui",
+      "title": "MailIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/mail-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/mail-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rocket",
+      "type": "registry:ui",
+      "title": "RocketIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/rocket-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/rocket-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "type": "registry:ui",
+      "title": "SettingsIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/settings-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/settings-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "camera",
+      "type": "registry:ui",
+      "title": "CameraIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/camera-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/camera-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cloud-rain",
+      "type": "registry:ui",
+      "title": "CloudRainIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cloud-rain-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cloud-rain-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sun",
+      "type": "registry:ui",
+      "title": "SunIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/sun-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/sun-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "moon",
+      "type": "registry:ui",
+      "title": "MoonIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/moon-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/moon-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "search",
+      "type": "registry:ui",
+      "title": "SearchIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/search-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/search-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "download",
+      "type": "registry:ui",
+      "title": "DownloadIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/download-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/download-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chat",
+      "type": "registry:ui",
+      "title": "ChatIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/chat-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/chat-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "flame",
+      "type": "registry:ui",
+      "title": "FlameIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/flame-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/flame-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "gift",
+      "type": "registry:ui",
+      "title": "GiftIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/gift-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/gift-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "battery",
+      "type": "registry:ui",
+      "title": "BatteryIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/battery-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/battery-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "music",
+      "type": "registry:ui",
+      "title": "MusicIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/music-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/music-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "home",
+      "type": "registry:ui",
+      "title": "HomeIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/home-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/home-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "map-pin",
+      "type": "registry:ui",
+      "title": "MapPinIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/map-pin-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/map-pin-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "loader",
+      "type": "registry:ui",
+      "title": "LoaderIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/loader-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/loader-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bolt",
+      "type": "registry:ui",
+      "title": "BoltIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bolt-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bolt-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "user",
+      "type": "registry:ui",
+      "title": "UserIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/user-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/user-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "arrow-up",
+      "type": "registry:ui",
+      "title": "ArrowUpIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/arrow-up-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/arrow-up-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "arrow-left",
+      "type": "registry:ui",
+      "title": "ArrowLeftIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/arrow-left-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/arrow-left-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "undo",
+      "type": "registry:ui",
+      "title": "UndoIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/undo-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/undo-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "redo",
+      "type": "registry:ui",
+      "title": "RedoIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/redo-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/redo-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "refresh-cw",
+      "type": "registry:ui",
+      "title": "RefreshCwIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/refresh-cw-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/refresh-cw-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "repeat",
+      "type": "registry:ui",
+      "title": "RepeatIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/repeat-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/repeat-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shuffle",
+      "type": "registry:ui",
+      "title": "ShuffleIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/shuffle-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/shuffle-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "external-link",
+      "type": "registry:ui",
+      "title": "ExternalLinkIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/external-link-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/external-link-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "expand",
+      "type": "registry:ui",
+      "title": "ExpandIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/expand-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/expand-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "swap",
+      "type": "registry:ui",
+      "title": "SwapIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/swap-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/swap-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "trending-up",
+      "type": "registry:ui",
+      "title": "TrendingUpIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/trending-up-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/trending-up-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sort",
+      "type": "registry:ui",
+      "title": "SortIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/sort-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/sort-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shopping-bag",
+      "type": "registry:ui",
+      "title": "ShoppingBagIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/shopping-bag-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/shopping-bag-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cart",
+      "type": "registry:ui",
+      "title": "CartIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cart-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cart-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "credit-card",
+      "type": "registry:ui",
+      "title": "CreditCardIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/credit-card-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/credit-card-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wallet",
+      "type": "registry:ui",
+      "title": "WalletIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/wallet-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/wallet-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "coin",
+      "type": "registry:ui",
+      "title": "CoinIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/coin-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/coin-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "piggy-bank",
+      "type": "registry:ui",
+      "title": "PiggyBankIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/piggy-bank-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/piggy-bank-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "price-tag",
+      "type": "registry:ui",
+      "title": "PriceTagIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/price-tag-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/price-tag-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "receipt",
+      "type": "registry:ui",
+      "title": "ReceiptIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/receipt-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/receipt-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "storefront",
+      "type": "registry:ui",
+      "title": "StorefrontIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/storefront-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/storefront-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "diamond",
+      "type": "registry:ui",
+      "title": "DiamondIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/diamond-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/diamond-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "trophy",
+      "type": "registry:ui",
+      "title": "TrophyIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/trophy-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/trophy-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "crown",
+      "type": "registry:ui",
+      "title": "CrownIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/crown-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/crown-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "at-sign",
+      "type": "registry:ui",
+      "title": "AtSignIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/at-sign-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/at-sign-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "message-plus",
+      "type": "registry:ui",
+      "title": "MessagePlusIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/message-plus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/message-plus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mail-open",
+      "type": "registry:ui",
+      "title": "MailOpenIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/mail-open-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/mail-open-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "contacts",
+      "type": "registry:ui",
+      "title": "ContactsIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/contacts-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/contacts-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "video-call",
+      "type": "registry:ui",
+      "title": "VideoCallIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/video-call-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/video-call-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bell-off",
+      "type": "registry:ui",
+      "title": "BellOffIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bell-off-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bell-off-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reply",
+      "type": "registry:ui",
+      "title": "ReplyIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/reply-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/reply-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "thumbs-up",
+      "type": "registry:ui",
+      "title": "ThumbsUpIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/thumbs-up-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/thumbs-up-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "thumbs-down",
+      "type": "registry:ui",
+      "title": "ThumbsDownIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/thumbs-down-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/thumbs-down-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "user-plus",
+      "type": "registry:ui",
+      "title": "UserPlusIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/user-plus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/user-plus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "type": "registry:ui",
+      "title": "UsersIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/users-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/users-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "share",
+      "type": "registry:ui",
+      "title": "ShareIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/share-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/share-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "user-check",
+      "type": "registry:ui",
+      "title": "UserCheckIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/user-check-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/user-check-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "flag",
+      "type": "registry:ui",
+      "title": "FlagIcon",
+      "categories": [
+        "social"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/flag-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/flag-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "play",
+      "type": "registry:ui",
+      "title": "PlayIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/play-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/play-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pause",
+      "type": "registry:ui",
+      "title": "PauseIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/pause-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/pause-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "stop",
+      "type": "registry:ui",
+      "title": "StopIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/stop-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/stop-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "skip-forward",
+      "type": "registry:ui",
+      "title": "SkipForwardIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/skip-forward-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/skip-forward-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "skip-back",
+      "type": "registry:ui",
+      "title": "SkipBackIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/skip-back-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/skip-back-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "volume-off",
+      "type": "registry:ui",
+      "title": "VolumeOffIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/volume-off-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/volume-off-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "film",
+      "type": "registry:ui",
+      "title": "FilmIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/film-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/film-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "palette",
+      "type": "registry:ui",
+      "title": "PaletteIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/palette-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/palette-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "crop",
+      "type": "registry:ui",
+      "title": "CropIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/crop-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/crop-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "plus",
+      "type": "registry:ui",
+      "title": "PlusIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/plus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/plus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "minus",
+      "type": "registry:ui",
+      "title": "MinusIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/minus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/minus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "close",
+      "type": "registry:ui",
+      "title": "CloseIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/close-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/close-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "type": "registry:ui",
+      "title": "MenuIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/menu-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/menu-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "more-horizontal",
+      "type": "registry:ui",
+      "title": "MoreHorizontalIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/more-horizontal-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/more-horizontal-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "filter",
+      "type": "registry:ui",
+      "title": "FilterIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/filter-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/filter-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sliders",
+      "type": "registry:ui",
+      "title": "SlidersIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/sliders-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/sliders-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "eye",
+      "type": "registry:ui",
+      "title": "EyeIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/eye-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/eye-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "eye-off",
+      "type": "registry:ui",
+      "title": "EyeOffIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/eye-off-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/eye-off-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "info",
+      "type": "registry:ui",
+      "title": "InfoIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/info-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/info-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "help-circle",
+      "type": "registry:ui",
+      "title": "HelpCircleIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/help-circle-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/help-circle-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "alert-triangle",
+      "type": "registry:ui",
+      "title": "AlertTriangleIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/alert-triangle-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/alert-triangle-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "clock",
+      "type": "registry:ui",
+      "title": "ClockIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/clock-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/clock-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bookmark",
+      "type": "registry:ui",
+      "title": "BookmarkIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bookmark-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bookmark-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "link",
+      "type": "registry:ui",
+      "title": "LinkIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/link-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/link-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "log-in",
+      "type": "registry:ui",
+      "title": "LogInIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/log-in-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/log-in-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "log-out",
+      "type": "registry:ui",
+      "title": "LogOutIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/log-out-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/log-out-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shield-check",
+      "type": "registry:ui",
+      "title": "ShieldCheckIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/shield-check-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/shield-check-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "list",
+      "type": "registry:ui",
+      "title": "ListIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/list-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/list-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grid",
+      "type": "registry:ui",
+      "title": "GridIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/grid-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/grid-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cursor-click",
+      "type": "registry:ui",
+      "title": "CursorClickIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cursor-click-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cursor-click-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "history",
+      "type": "registry:ui",
+      "title": "HistoryIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/history-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/history-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "timer",
+      "type": "registry:ui",
+      "title": "TimerIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/timer-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/timer-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scan",
+      "type": "registry:ui",
+      "title": "ScanIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/scan-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/scan-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "zoom-in",
+      "type": "registry:ui",
+      "title": "ZoomInIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/zoom-in-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/zoom-in-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "zoom-out",
+      "type": "registry:ui",
+      "title": "ZoomOutIcon",
+      "categories": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/zoom-out-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/zoom-out-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "arrow-right",
+      "type": "registry:ui",
+      "title": "ArrowRightIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/arrow-right-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/arrow-right-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "arrow-down",
+      "type": "registry:ui",
+      "title": "ArrowDownIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/arrow-down-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/arrow-down-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chevron-left",
+      "type": "registry:ui",
+      "title": "ChevronLeftIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/chevron-left-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/chevron-left-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chevron-right",
+      "type": "registry:ui",
+      "title": "ChevronRightIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/chevron-right-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/chevron-right-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chevron-up",
+      "type": "registry:ui",
+      "title": "ChevronUpIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/chevron-up-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/chevron-up-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chevron-down",
+      "type": "registry:ui",
+      "title": "ChevronDownIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/chevron-down-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/chevron-down-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "corner-down-left",
+      "type": "registry:ui",
+      "title": "CornerDownLeftIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/corner-down-left-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/corner-down-left-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "collapse",
+      "type": "registry:ui",
+      "title": "CollapseIcon",
+      "categories": [
+        "arrows"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/collapse-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/collapse-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "basket",
+      "type": "registry:ui",
+      "title": "BasketIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/basket-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/basket-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "package",
+      "type": "registry:ui",
+      "title": "PackageIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/package-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/package-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "truck",
+      "type": "registry:ui",
+      "title": "TruckIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/truck-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/truck-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "barcode",
+      "type": "registry:ui",
+      "title": "BarcodeIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/barcode-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/barcode-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "coupon",
+      "type": "registry:ui",
+      "title": "CouponIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/coupon-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/coupon-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calculator",
+      "type": "registry:ui",
+      "title": "CalculatorIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/calculator-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/calculator-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "banknote",
+      "type": "registry:ui",
+      "title": "BanknoteIcon",
+      "categories": [
+        "commerce"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/banknote-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/banknote-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "map",
+      "type": "registry:ui",
+      "title": "MapIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/map-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/map-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "train",
+      "type": "registry:ui",
+      "title": "TrainIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/train-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/train-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bus",
+      "type": "registry:ui",
+      "title": "BusIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bicycle",
+      "type": "registry:ui",
+      "title": "BicycleIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bicycle-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bicycle-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ticket",
+      "type": "registry:ui",
+      "title": "TicketIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/ticket-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/ticket-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "navigation",
+      "type": "registry:ui",
+      "title": "NavigationIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/navigation-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/navigation-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "route",
+      "type": "registry:ui",
+      "title": "RouteIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/route-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/route-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "lightbulb",
+      "type": "registry:ui",
+      "title": "LightbulbIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/lightbulb-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/lightbulb-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "door",
+      "type": "registry:ui",
+      "title": "DoorIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/door-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/door-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "armchair",
+      "type": "registry:ui",
+      "title": "ArmchairIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/armchair-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/armchair-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wrench",
+      "type": "registry:ui",
+      "title": "WrenchIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/wrench-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/wrench-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wall-outlet",
+      "type": "registry:ui",
+      "title": "WallOutletIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/wall-outlet-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/wall-outlet-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "building",
+      "type": "registry:ui",
+      "title": "BuildingIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/building-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/building-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "flower",
+      "type": "registry:ui",
+      "title": "FlowerIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/flower-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/flower-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "seedling",
+      "type": "registry:ui",
+      "title": "SeedlingIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/seedling-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/seedling-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mountain",
+      "type": "registry:ui",
+      "title": "MountainIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/mountain-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/mountain-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "waves",
+      "type": "registry:ui",
+      "title": "WavesIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/waves-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/waves-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cloud",
+      "type": "registry:ui",
+      "title": "CloudIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cloud-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cloud-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "snowflake",
+      "type": "registry:ui",
+      "title": "SnowflakeIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/snowflake-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/snowflake-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "umbrella",
+      "type": "registry:ui",
+      "title": "UmbrellaIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/umbrella-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/umbrella-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "thermometer",
+      "type": "registry:ui",
+      "title": "ThermometerIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/thermometer-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/thermometer-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wind",
+      "type": "registry:ui",
+      "title": "WindIcon",
+      "categories": [
+        "weather"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/wind-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/wind-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "folder",
+      "type": "registry:ui",
+      "title": "FolderIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/folder-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/folder-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "document",
+      "type": "registry:ui",
+      "title": "DocumentIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/document-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/document-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "clipboard",
+      "type": "registry:ui",
+      "title": "ClipboardIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/clipboard-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/clipboard-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "archive-box",
+      "type": "registry:ui",
+      "title": "ArchiveBoxIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/archive-box-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/archive-box-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "paperclip",
+      "type": "registry:ui",
+      "title": "PaperclipIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/paperclip-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/paperclip-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "pencil",
+      "type": "registry:ui",
+      "title": "PencilIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/pencil-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/pencil-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "notebook",
+      "type": "registry:ui",
+      "title": "NotebookIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/notebook-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/notebook-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "printer",
+      "type": "registry:ui",
+      "title": "PrinterIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/printer-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/printer-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "inbox",
+      "type": "registry:ui",
+      "title": "InboxIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/inbox-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/inbox-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "phone",
+      "type": "registry:ui",
+      "title": "PhoneIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/phone-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/phone-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "megaphone",
+      "type": "registry:ui",
+      "title": "MegaphoneIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/megaphone-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/megaphone-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar-day",
+      "type": "registry:ui",
+      "title": "CalendarDayIcon",
+      "categories": [
+        "communication"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/calendar-day-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/calendar-day-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "play-pause",
+      "type": "registry:ui",
+      "title": "PlayPauseIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/play-pause-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/play-pause-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "headphones",
+      "type": "registry:ui",
+      "title": "HeadphonesIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/headphones-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/headphones-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "microphone",
+      "type": "registry:ui",
+      "title": "MicrophoneIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/microphone-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/microphone-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "video-camera",
+      "type": "registry:ui",
+      "title": "VideoCameraIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/video-camera-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/video-camera-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "clapperboard",
+      "type": "registry:ui",
+      "title": "ClapperboardIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/clapperboard-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/clapperboard-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "picture",
+      "type": "registry:ui",
+      "title": "PictureIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/picture-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/picture-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "speaker",
+      "type": "registry:ui",
+      "title": "SpeakerIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/speaker-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/speaker-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vinyl",
+      "type": "registry:ui",
+      "title": "VinylIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/vinyl-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/vinyl-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "radio",
+      "type": "registry:ui",
+      "title": "RadioIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/radio-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/radio-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "gamepad",
+      "type": "registry:ui",
+      "title": "GamepadIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/gamepad-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/gamepad-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "guitar",
+      "type": "registry:ui",
+      "title": "GuitarIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/guitar-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/guitar-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tv",
+      "type": "registry:ui",
+      "title": "TvIcon",
+      "categories": [
+        "media"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/tv-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/tv-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "leaf",
+      "type": "registry:ui",
+      "title": "LeafIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/leaf-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/leaf-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "potted-plant",
+      "type": "registry:ui",
+      "title": "PottedPlantIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/potted-plant-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/potted-plant-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree",
+      "type": "registry:ui",
+      "title": "TreeIcon",
+      "categories": [
+        "nature"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/tree-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/tree-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "airplane",
+      "type": "registry:ui",
+      "title": "AirplaneIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/airplane-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/airplane-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "suitcase",
+      "type": "registry:ui",
+      "title": "SuitcaseIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/suitcase-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/suitcase-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "compass",
+      "type": "registry:ui",
+      "title": "CompassIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/compass-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/compass-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tent",
+      "type": "registry:ui",
+      "title": "TentIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/tent-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/tent-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "car",
+      "type": "registry:ui",
+      "title": "CarIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/car-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/car-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "earth",
+      "type": "registry:ui",
+      "title": "EarthIcon",
+      "categories": [
+        "travel"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/earth-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/earth-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "key",
+      "type": "registry:ui",
+      "title": "KeyIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/key-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/key-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "lamp",
+      "type": "registry:ui",
+      "title": "LampIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/lamp-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/lamp-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "coffee",
+      "type": "registry:ui",
+      "title": "CoffeeIcon",
+      "categories": [
+        "home"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/coffee-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/coffee-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "copy",
+      "type": "registry:ui",
+      "title": "CopyIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/copy-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/copy-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cut",
+      "type": "registry:ui",
+      "title": "CutIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cut-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cut-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "paste",
+      "type": "registry:ui",
+      "title": "PasteIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/paste-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/paste-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "edit",
+      "type": "registry:ui",
+      "title": "EditIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/edit-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/edit-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "save",
+      "type": "registry:ui",
+      "title": "SaveIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/save-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/save-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-plus",
+      "type": "registry:ui",
+      "title": "FilePlusIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/file-plus-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/file-plus-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "folder-open",
+      "type": "registry:ui",
+      "title": "FolderOpenIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/folder-open-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/folder-open-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-search",
+      "type": "registry:ui",
+      "title": "FileSearchIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/file-search-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/file-search-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "archive-zip",
+      "type": "registry:ui",
+      "title": "ArchiveZipIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/archive-zip-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/archive-zip-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spreadsheet",
+      "type": "registry:ui",
+      "title": "SpreadsheetIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/spreadsheet-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/spreadsheet-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "upload",
+      "type": "registry:ui",
+      "title": "UploadIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/upload-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/upload-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cloud-download",
+      "type": "registry:ui",
+      "title": "CloudDownloadIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/cloud-download-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/cloud-download-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-pdf",
+      "type": "registry:ui",
+      "title": "FilePdfIcon",
+      "categories": [
+        "files"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/file-pdf-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/file-pdf-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "wifi",
+      "type": "registry:ui",
+      "title": "WifiIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/wifi-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/wifi-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bluetooth",
+      "type": "registry:ui",
+      "title": "BluetoothIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/bluetooth-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/bluetooth-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "monitor",
+      "type": "registry:ui",
+      "title": "MonitorIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/monitor-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/monitor-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "laptop",
+      "type": "registry:ui",
+      "title": "LaptopIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/laptop-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/laptop-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "smartphone",
+      "type": "registry:ui",
+      "title": "SmartphoneIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/smartphone-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/smartphone-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "keyboard",
+      "type": "registry:ui",
+      "title": "KeyboardIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/keyboard-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/keyboard-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mouse",
+      "type": "registry:ui",
+      "title": "MouseIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/mouse-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/mouse-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "code",
+      "type": "registry:ui",
+      "title": "CodeIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/code-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/code-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "terminal",
+      "type": "registry:ui",
+      "title": "TerminalIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/terminal-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/terminal-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "database",
+      "type": "registry:ui",
+      "title": "DatabaseIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/database-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/database-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "plug",
+      "type": "registry:ui",
+      "title": "PlugIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/plug-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/plug-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "power",
+      "type": "registry:ui",
+      "title": "PowerIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/power-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/power-icon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "server",
+      "type": "registry:ui",
+      "title": "ServerIcon",
+      "categories": [
+        "tech"
+      ],
+      "files": [
+        {
+          "path": "components/iconsroom/server-icon.tsx",
+          "type": "registry:ui",
+          "target": "components/iconsroom/server-icon.tsx"
+        }
+      ]
+    }
+  ]
+}

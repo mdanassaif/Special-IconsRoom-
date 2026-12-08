@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<defs>
+<linearGradient id="lw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="oklch(.80 .13 290)"/><stop offset="1" stop-color="oklch(.58 .19 285)"/></linearGradient>
+<linearGradient id="rw" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(.92 .07 290)"/><stop offset="1" stop-color="oklch(.74 .13 288)"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(.90 .07 40)"/><stop offset="1" stop-color="oklch(.80 .12 35)"/></linearGradient>
+<radialGradient id="bl" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="oklch(.86 .16 75)"/><stop offset=".75" stop-color="oklch(.68 .19 45)"/><stop offset="1" stop-color="oklch(.6 .18 40)"/></radialGradient>
+<radialGradient id="bs" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a1d5c" stop-opacity=".45"/><stop offset="1" stop-color="#3a1d5c" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M16 29.5 29 22.8 16 16.1 3 22.8z" fill="url(#fl)"/>
+<path d="M3 22.8V9.6L16 2.9v13.2z" fill="url(#lw)"/>
+<path d="M16 16.1V2.9l13 6.7v13.2z" fill="url(#rw)"/>
+<path d="M20.2 8.6l4.6 2.4v4.6l-4.6-2.4z" fill="#fff" opacity=".75"/>
+<path d="M3 9.6 16 2.9l13 6.7" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M16 2.9v13.2" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/>
+
+<g><circle cx="16" cy="18.6" r="3.6" fill="url(#bl)"/><ellipse cx="14.7" cy="17.2" rx="1.2" ry=".75" fill="#fff" opacity=".9"/></g>
+</svg>
