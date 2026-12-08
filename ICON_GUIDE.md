@@ -1,8 +1,8 @@
 # IconsRoom v2 icon guide
 
-Every icon is an **original** 3D object drawn on a 64×64 grid. It has its own motion and its own synthesised sound, and the sound is timed to the motion. Never copy or trace another icon set or a brand's artwork (Apple, Airbnb, Lucide, Heroicons, Jiggicons, Lively Kit, etc.). Draw your own geometry.
+Every icon is an **original** 3D object drawn on a 64×64 grid. It has its own motion and its own synthesised sound, and the sound is timed to the motion. Never copy or trace another icon set or anyone's artwork. Draw your own geometry.
 
-Read `icons.js` first. The 28 icons there are the quality bar. `bell`, `lock`, `camera`, `mail`, `gift` and `droplet` are good references.
+Read `icons.js` first. The 28 icons there are the quality bar. `bell`, `lock`, `camera`, `mail`, `gift` and `droplet` are good examples to learn from.
 
 ## File format: a pack
 

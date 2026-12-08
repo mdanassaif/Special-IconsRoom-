@@ -266,7 +266,7 @@ pre .t{color:#d9480f}pre .s{color:#2b8a3e}pre .k{color:#7048e8}pre .c{color:var(
 [data-theme=dark] .brand .v{color:oklch(.82 .1 290);background:oklch(.32 .06 290)}
 @media (prefers-reduced-motion:reduce){.brand.hop .lg-ball,.brand.hop .lg-sh,.brand.hop .wm i{animation:none}}
 
-/* ---------- dock v2: one slim pill, like the reference ---------- */
+/* ---------- dock v2: one slim pill ---------- */
 .dock{border-radius:99px;box-shadow:0 0 0 1px #0000000d,0 10px 30px -8px #0000002e,0 2px 6px #0000000f}
 .dock:has(.codewrap:not([hidden])){border-radius:22px}
 .dock-idle{height:44px;padding:0 18px;font-size:13.5px}
@@ -284,7 +284,7 @@ pre .t{color:#d9480f}pre .s{color:#2b8a3e}pre .k{color:#7048e8}pre .c{color:var(
 .dock-pick .acts .pill svg{width:14px;height:14px}
 .dock-pick .acts .pill.ic{width:34px;padding:0;justify-content:center}
 .dock-pick .codewrap{flex-basis:100%}
-/* picked tile: darker fill, no outline (reference style) */
+/* picked tile: darker fill, no outline */
 .tile[aria-pressed=true]{background:var(--pill2);box-shadow:none}
 @media (max-width:860px){.chip-code,.pcat{display:none}.dock-pick{flex-wrap:nowrap}}
 
