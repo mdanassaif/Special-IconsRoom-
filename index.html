@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IconsRoom v2 — open-source 3D icons that move</title>
+<meta name="description" content="Open-source animated icons with sound. Pure CSS motion, zero dependencies. Copy as React or SVG.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23111'/%3E%3Cpath d='M13 4.5 6.5 13.5h5l-1 6 6.5-9h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=46">
+<script>try{const t=localStorage.getItem('ki-theme');if(t)document.documentElement.dataset.theme=t}catch(_){}</script>
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+
+    <nav class="nav">
+      <button class="nv" id="nav-all"><span class="gi" data-ic="star"></span>All icons</button>
+      <button class="nv" id="nav-rand"><span class="gi" data-ic="gift"></span>Surprise me</button>
+      <button class="nv" id="nav-sound"><span class="gi" id="sndi" data-ic="speaker"></span><span id="sndl">Sound on</span></button>
+    </nav>
+    <div class="rule"></div>
+
+    <div class="cats" id="cats"></div>
+
+    <div class="opt">
+      <div class="oh"><span>Colour</span><span class="ov" id="tintv"></span></div>
+      <div class="dots" id="tints"></div>
+      <div class="oh"><span>Speed</span><span class="ov" id="spdv"></span></div>
+      <div class="seg slide" id="speeds"></div>
+    </div>
+
+    <footer class="brand-card">
+      <a class="bc-top brand" href="#" aria-label="IconsRoom v2">
+        <span class="bc-logo"><span class="logo" id="logo"><svg viewBox="0 0 32 32" aria-hidden="true">
+<defs>
+<linearGradient id="lw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="oklch(.80 .13 290)"/><stop offset="1" stop-color="oklch(.58 .19 285)"/></linearGradient>
+<linearGradient id="rw" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(.92 .07 290)"/><stop offset="1" stop-color="oklch(.74 .13 288)"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="oklch(.90 .07 40)"/><stop offset="1" stop-color="oklch(.80 .12 35)"/></linearGradient>
+<radialGradient id="bl" cx=".36" cy=".32" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="oklch(.86 .16 75)"/><stop offset=".75" stop-color="oklch(.68 .19 45)"/><stop offset="1" stop-color="oklch(.6 .18 40)"/></radialGradient>
+<radialGradient id="bs" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a1d5c" stop-opacity=".45"/><stop offset="1" stop-color="#3a1d5c" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M16 29.5 29 22.8 16 16.1 3 22.8z" fill="url(#fl)"/>
+<path d="M3 22.8V9.6L16 2.9v13.2z" fill="url(#lw)"/>
+<path d="M16 16.1V2.9l13 6.7v13.2z" fill="url(#rw)"/>
+<path d="M20.2 8.6l4.6 2.4v4.6l-4.6-2.4z" fill="#fff" opacity=".75"/>
+<path d="M3 9.6 16 2.9l13 6.7" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M16 2.9v13.2" stroke="#fff" stroke-opacity=".35" stroke-width=".6"/>
+<ellipse class="lg-sh" cx="16.4" cy="22.6" rx="4.2" ry="1.5" fill="url(#bs)"/>
+<g class="lg-ball"><circle cx="16" cy="18.6" r="3.6" fill="url(#bl)"/><ellipse cx="14.7" cy="17.2" rx="1.2" ry=".75" fill="#fff" opacity=".9"/></g>
+</svg></span></span>
+        <span class="bc-txt"><span class="wm">Icons<b><i style="--i:0">R</i><i style="--i:1">o</i><i style="--i:2">o</i><i style="--i:3">m</i></b><span class="v">v2</span></span><span class="bc-sub"><span id="bcn">88</span> icons that move</span></span>
+      </a>
+      <a class="gh" id="gh" href="https://github.com/mdanassaif/Special-IconsRoom-" target="_blank" rel="noopener" aria-label="IconsRoom on GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg>
+        <span class="gh-l">Star on GitHub</span>
+        <span class="gh-n" title="Stars"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.2 3.5 14.6l.9-5L.8 6.1l5-.7z"/></svg><b id="ghs">–</b></span>
+        <span class="gh-n" title="Forks"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M4.5 4.2v1.3c0 1.2 1 2.1 2.1 2.1h2.8c1.2 0 2.1-.9 2.1-2.1V4.2M8 7.6v4.2"/><circle cx="4.5" cy="3" r="1.4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="11.5" cy="3" r="1.4" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="13" r="1.4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><b id="ghf">–</b></span>
+      </a>
+    </footer>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <label class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="q" type="search" placeholder="Search icons" autocomplete="off" spellcheck="false" aria-label="Search icons">
+        <kbd>/</kbd>
+      </label>
+      <div class="sp"></div>
+      <label class="pill sel"><select id="size" aria-label="Preview size"></select><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></label>
+      <div class="theme-sw" role="group" aria-label="Theme"><button data-theme-set="light" title="Light mode" aria-label="Light mode"><span class="gi" data-ic="sun"></span></button><button data-theme-set="dark" title="Dark mode" aria-label="Dark mode"><span class="gi" data-ic="moon"></span></button></div>
+    </div>
+
+
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No icons match “<span id="emq"></span>”. <a href="https://github.com/mdanassaif/Special-IconsRoom-/issues/new" target="_blank" rel="noopener">Request one</a></p>
+  </main>
+</div>
+
+<div class="dock" id="dock" aria-live="polite">
+  <div class="dock-idle" id="idle"><span id="idlehint">Click an icon to preview it with sound.</span><span class="muted" id="idlec"></span></div>
+  <div class="dock-pick" id="pick" hidden>
+    <button class="pv" id="pv" aria-label="Replay with sound"></button>
+    <b id="pname"></b>
+    <span class="pcat" id="ptags"></span>
+    <button class="chip-code" id="ccmd" title="Copy JSX"><code id="pjsx"></code></button>
+    <div class="acts">
+      <button class="pill ic" id="vcode" aria-pressed="false" title="View code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></button>
+      <button class="pill" id="csvg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Copy SVG</button>
+      <button class="pill dark" id="creact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Copy React</button>
+    </div>
+    <div class="codewrap" id="codewrap" hidden>
+      <div class="ctabs" id="ctabs"></div>
+      <pre id="code"></pre>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="icons.js?v=46"></script>
+<script src="packs/arrows.js?v=46"></script>
+<script src="packs/media.js?v=46"></script>
+<script src="packs/commerce.js?v=46"></script>
+<script src="packs/files.js?v=46"></script>
+<script src="packs/places.js?v=46"></script>
+<script src="packs/controls.js?v=46"></script>
+<script src="packs/workspace.js?v=46"></script>
+<script src="packs/connections.js?v=46"></script>
+<script src="packs/everyday.js?v=46"></script>
+<script src="sound-levels.js?v=46"></script>
+<script src="sound.js?v=46"></script>
+<script src="app.js?v=46"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>frames</title>
+<style>body{margin:0;padding:16px;font:12px Inter,system-ui;background:#fff}
+.row{display:flex;align-items:center;gap:6px;margin-bottom:6px}.row b{width:84px;font-weight:500}
+.c{width:76px;height:76px;background:#f4f4f5;border-radius:12px;display:grid;place-items:center;position:relative}
+.c span{position:absolute;bottom:2px;right:5px;color:#999;font-size:9px}
+.c svg{width:60px;height:60px}</style></head>
+<body><div id="o"></div>
+<script src="icons.js?v=41"></script>
+<script src="packs/arrows.js?v=37"></script>
+<script src="packs/media.js?v=37"></script>
+<script src="packs/commerce.js?v=37"></script>
+<script src="packs/files.js?v=41"></script>
+<script src="packs/places.js?v=37"></script>
+<script src="packs/controls.js?v=41"></script>
+<script src="packs/workspace.js?v=41"></script>
+<script src="packs/connections.js?v=41"></script>
+<script src="packs/everyday.js?v=41"></script>
+<script src="sound-levels.js?v=41"></script>
+<script>
+const {ICONS,css,svg}=KI, F=[0,.12,.26,.4,.55,.7,.85];
+const st=document.createElement('style');st.textContent=ICONS.map(i=>css(i,'ki-'+i.n)).join('');document.head.append(st);
+const only=location.hash.slice(1).split(',').filter(Boolean);
+o.innerHTML=ICONS.filter(i=>!only.length||only.includes(i.n)).map(i=>`<div class="row"><b>${i.n}</b>${F.map(f=>`<div class="c" data-f="${f}">${svg(i,{size:60,cls:'ki-on'})}<span>${Math.round(f*100)}%</span></div>`).join('')}</div>`).join('');
+requestAnimationFrame(()=>{document.querySelectorAll('.c').forEach(c=>{const A=c.querySelector('svg').getAnimations({subtree:true});const T=Math.max(...A.map(a=>{const t=a.effect.getComputedTiming();return t.endTime}),1);A.forEach(a=>{a.pause();a.currentTime=+c.dataset.f*T})})});
+</script></body></html>

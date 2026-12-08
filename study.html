@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Study — IconsRoom v2</title>
+<link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=37">
+<style>
+.sapp{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1280px;margin:0 auto;min-height:100vh}
+.slist{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 14px;scrollbar-width:none}
+.slist .it{height:40px;gap:10px;justify-content:flex-start}
+.slist .it svg{width:26px;height:26px;flex:none}
+.smain{padding:28px 28px 60px 10px}
+.shead{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.shead h1{font-size:22px;font-weight:600;letter-spacing:-.02em;margin:0;margin-right:auto}
+.shead .muted{font-size:14px}
+.stage2{height:340px;border-radius:24px;background:var(--tile);display:grid;place-items:center;position:relative;cursor:pointer}
+.stage2 svg{width:230px;height:230px}
+.stage2 .hint{position:absolute;bottom:14px;left:18px;color:var(--mu);font-size:13px}
+.tl{margin-top:16px;border-radius:20px;background:var(--tile);padding:16px 18px 18px;position:relative}
+.tlrow{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;height:30px}
+.tlrow .lb{font:12px "JetBrains Mono",monospace;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lane{position:relative;height:100%;border-left:1px solid var(--line)}
+.bar{position:absolute;top:8px;bottom:8px;border-radius:6px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--pill2)}
+.bar i{position:absolute;top:2px;bottom:2px;width:2px;border-radius:2px;background:var(--ink);opacity:.55;transform:translateX(-1px)}
+.snd{position:absolute;top:3px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.snd b{width:11px;height:11px;border-radius:50%;background:var(--ink)}
+.snd span{font:10px "JetBrains Mono",monospace;color:var(--mu);margin-top:1px}
+.snd.glass b{background:oklch(.7 .16 250)}.snd.bubble b{background:oklch(.72 .15 210)}.snd.thud b{background:oklch(.6 .12 40)}
+.snd.air b{background:oklch(.78 .05 250)}.snd.tap b{background:var(--mu)}
+.sndrow{height:44px}
+.ruler{height:20px}
+.ruler .lane{border-left:0}
+.ruler .lane span{position:absolute;font:10.5px "JetBrains Mono",monospace;color:var(--mu);transform:translateX(-50%)}
+.ph{position:absolute;top:10px;bottom:10px;width:2px;background:oklch(.65 .2 25);border-radius:2px;pointer-events:none;opacity:0}
+.notes{margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.note{border-radius:16px;background:var(--tile);padding:14px 16px;font-size:14px}
+.note b{display:block;font-weight:500;margin-bottom:2px}
+.note span{color:var(--mu)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--mu)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:0}
+@media(max-width:820px){.sapp{grid-template-columns:1fr}.slist{position:static;height:auto;display:flex;overflow-x:auto;padding:12px}.slist .it{width:auto;flex:none}.smain{padding:12px}}
+</style>
+</head>
+<body>
+<div class="sapp">
+  <aside class="slist" id="list"></aside>
+  <main class="smain">
+    <div class="shead">
+      <h1 id="nm"></h1>
+      <span class="muted" id="meta"></span>
+      <div class="seg2" id="spd"></div>
+      <button class="pill dark" id="playb">Play ▸</button>
+      <a class="pill" href="index.html">Library</a>
+    </div>
+    <div class="stage2" id="stage"><div id="big"></div><span class="hint">click or press space to play · ← → to switch icon</span></div>
+    <div class="tl" id="tl"></div>
+    <div class="legend">
+      <span><i style="background:oklch(.7 .16 250)"></i>glass tone</span><span><i style="background:oklch(.72 .15 210)"></i>bubble</span>
+      <span><i style="background:oklch(.6 .12 40)"></i>thud / impact</span><span><i style="background:oklch(.78 .05 250)"></i>air / whoosh</span>
+      <span><i style="background:var(--mu)"></i>tap / click</span><span>│ ticks inside a bar = keyframes</span>
+    </div>
+    <div class="notes">
+      <div class="note"><b>One light</b><span>Every icon is lit from the top-left: highlight, mid-tone, core shadow, then reflected light at the far edge.</span></div>
+      <div class="note"><b>Two shadows</b><span>A tight contact shadow plus a soft ambient one, nudged right, that shrink and spread with the motion.</span></div>
+      <div class="note"><b>Motion</b><span>Anticipation before the move, squash and stretch on impact, overshoot that settles, parts that lag and follow through.</span></div>
+      <div class="note"><b>Sound on the beat</b><span>Each sound is pinned to a keyframe (e.g. <code>.cl@30</code>), so it moves with the animation and the speed setting.</span></div>
+    </div>
+  </main>
+</div>
+<script src="icons.js?v=41"></script>
+<script src="packs/arrows.js?v=37"></script>
+<script src="packs/media.js?v=37"></script>
+<script src="packs/commerce.js?v=37"></script>
+<script src="packs/files.js?v=41"></script>
+<script src="packs/places.js?v=37"></script>
+<script src="packs/controls.js?v=41"></script>
+<script src="packs/workspace.js?v=41"></script>
+<script src="packs/connections.js?v=41"></script>
+<script src="packs/everyday.js?v=41"></script>
+<script src="sound-levels.js?v=41"></script>
+<script src="sound.js?v=37"></script>
+<script>
+(() => {
+  const { ICONS, css, svg, events } = KI, $ = (s) => document.querySelector(s);
+  let speed = 1, cur = ICONS[0], t0 = 0, raf = 0, timer = 0;
+  const style = document.createElement('style'); document.head.append(style);
+  const restyle = () => style.textContent = ICONS.map((i) => css(i, 'ki-' + i.n, speed, false)).join('');
+  restyle();
+
+  $('#list').innerHTML = ICONS.map((i) => `<button class="it" data-n="${i.n}">${svg(i, { size: 26 })}<span>${i.n}</span></button>`).join('');
+  $('#spd').innerHTML = '';
+  $('#spd').outerHTML = `<div class="seg2" id="spd" style="display:flex;gap:4px">${[[1, '1×'], [.5, '0.5×'], [.25, '0.25×']].map(([v, l]) => `<button class="pill" style="height:36px;padding:0 12px" data-s="${v}" aria-pressed="${v === speed}">${l}</button>`).join('')}</div>`;
+
+  function tracks(ic) {
+    return ic.a.map(([sel, d]) => {
+      const t = [...d.matchAll(/(\d*\.?\d+)s\b/g)].map((m) => +m[1] * 1000), name = (d.match(/@([\w-]+)/) || [])[1];
+      const iter = /\binfinite\b/.test(d) ? 1 : +((d.replace(/cubic-bezier\([^)]*\)|steps\([^)]*\)/g, '').match(/\s(\d+)\s*$/) || [])[1] || 1);
+      const kf = [...new Set([...(ic.k[name] || '').matchAll(/(\d+)%/g)].map((m) => +m[1]))].sort((a, b) => a - b);
+      return { sel, name, dur: t[0] || 0, delay: t[1] || 0, iter, kf };
+    });
+  }
+  function paint() {
+    document.querySelectorAll('#list .it').forEach((b) => b.setAttribute('aria-pressed', b.dataset.n === cur.n));
+    $('#nm').textContent = cur.n;
+    const T = tracks(cur), ev = events(cur);
+    const end = Math.max(...T.map((x) => x.delay + x.dur * x.iter), ...ev.map((e) => e[0] + 200)) * 1.05;
+    $('#meta').textContent = `${cur.cat} · ${T.length} moving parts · ${ev.length} sounds · ${Math.round(end / speed)} ms`;
+    $('#big').innerHTML = svg(cur, { size: 230 });
+    const pct = (ms) => (ms / end * 100).toFixed(3) + '%';
+    const step = end > 1400 ? 250 : 100, ticks = [];
+    for (let m = 0; m <= end; m += step) ticks.push(m);
+    $('#tl').innerHTML =
+      `<div class="tlrow ruler"><span></span><div class="lane">${ticks.map((m) => `<span style="left:${pct(m)}">${Math.round(m / speed)}</span>`).join('')}</div></div>` +
+      T.map((x) => {
+        let bars = '';
+        for (let k = 0; k < x.iter; k++) { const st = x.delay + k * x.dur; bars += `<div class="bar" style="left:${pct(st)};width:${pct(x.dur)}">${x.kf.map((p) => `<i style="left:${p}%"></i>`).join('')}</div>`; }
+        return `<div class="tlrow"><span class="lb">${x.sel} ${x.name}</span><div class="lane">${bars}</div></div>`;
+      }).join('') +
+      `<div class="tlrow sndrow"><span class="lb">sound</span><div class="lane">${ev.map(([ms, fn]) => `<div class="snd ${fn}" style="left:${pct(ms)}"><b></b><span>${fn}</span></div>`).join('')}</div></div><div class="ph" id="ph"></div>`;
+    $('#tl').dataset.end = end;
+  }
+  function play() {
+    const s = $('#big svg'); s.classList.remove('ki-on'); void s.getBoundingClientRect(); s.classList.add('ki-on');
+    KISound.playIcon(cur, { speed });
+    t0 = performance.now(); cancelAnimationFrame(raf); clearTimeout(timer);
+    const end = +$('#tl').dataset.end / speed, lane = $('#tl .tlrow:nth-child(2) .lane'), box = $('#tl').getBoundingClientRect(), lb = lane.getBoundingClientRect();
+    const ph = $('#ph'); ph.style.opacity = 1;
+    (function tick() {
+      const e = performance.now() - t0, x = Math.min(1, e / end);
+      ph.style.left = (lb.left - box.left + x * lb.width) + 'px';
+      if (x < 1) raf = requestAnimationFrame(tick); else ph.style.opacity = 0;
+    })();
+    timer = setTimeout(() => s.classList.remove('ki-on'), end + 200);
+  }
+  function go(ic) { cur = ic; paint(); history.replaceState(null, '', '#' + ic.n); setTimeout(play, 120); }
+  $('#list').addEventListener('click', (e) => { const b = e.target.closest('[data-n]'); if (b) go(ICONS.find((i) => i.n === b.dataset.n)); });
+  document.addEventListener('click', (e) => { const b = e.target.closest('[data-s]'); if (!b) return; speed = +b.dataset.s; document.querySelectorAll('[data-s]').forEach((x) => x.setAttribute('aria-pressed', x === b)); restyle(); paint(); play(); });
+  $('#stage').addEventListener('click', play); $('#playb').addEventListener('click', play);
+  addEventListener('keydown', (e) => {
+    if (e.key === ' ') { e.preventDefault(); play(); }
+    const k = ICONS.indexOf(cur);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowRight') { e.preventDefault(); go(ICONS[(k + 1) % ICONS.length]); }
+    if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') { e.preventDefault(); go(ICONS[(k - 1 + ICONS.length) % ICONS.length]); }
+  });
+  cur = ICONS.find((i) => i.n === location.hash.slice(1)) || ICONS[0];
+  paint();
+})();
+</script>
+</body>
+</html>
